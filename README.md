@@ -1,6 +1,6 @@
 # The Last-Minute Cancel, One Line
 
-[![make.fun](https://make.fun/badge/u-adzinsyariif-the-last-minute-cancel-one-line-8e5b9be5.svg)](https://make.fun/competitions/u-adzinsyariif-the-last-minute-cancel-one-line-8e5b9be5)
+[![make.fun](https://make.fun/badge/u-adzinsyariif-the-last-minute-cancel-one-line-8e5b9be5.svg)](https://make.fun/bounty/u-adzinsyariif-the-last-minute-cancel-one-line-8e5b9be5?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-last-minute-cancel-one-line-8e5b9be5)
 [![rank](https://make.fun/badge/u-adzinsyariif-the-last-minute-cancel-one-line-8e5b9be5/janiyabautista613/last-minute-cancel-dec18/rank.svg)](https://make.fun/competitions/u-adzinsyariif-the-last-minute-cancel-one-line-8e5b9be5)
 [![reward](https://make.fun/badge/u-adzinsyariif-the-last-minute-cancel-one-line-8e5b9be5/janiyabautista613/last-minute-cancel-dec18/reward.svg)](https://make.fun/competitions/u-adzinsyariif-the-last-minute-cancel-one-line-8e5b9be5)
 
